@@ -1,0 +1,72 @@
+You should also create a text file, specification.txt, which lists the 10 HTML tags and
+5 CSS properties you’ve used, as well as a brief (one-sentence) description of how you chose
+to use JavaScript and Bootstrap.
+
+HTML Tags Used:
+---------------
+<!DOCTYPE>       - Declares the document type and HTML version
+<html>           - Root element of the HTML document
+<head>           - Contains meta information and linked resources
+<meta>           - Provides metadata like charset, viewport, and Open Graph data
+<title>          - Sets the title shown in the browser tab
+<link>           - Links external stylesheets and icons
+<script>         - Embeds or links to JavaScript code
+<body>           - Contains the content visible on the webpage
+<header>         - Used for the top section including the navbar
+<nav>            - Defines the navigation bar with links
+<ul>             - Creates unordered lists for the navigation menu
+<li>             - Defines individual list items in menus
+<a>              - Anchor tags for hyperlinks
+<img>            - Embeds images like logos and profile pictures
+<main>           - Denotes the primary content section
+<section>        - Defines different logical content blocks
+<div>            - Generic container used throughout the layout
+<h1> to <h4>     - Headings for titles and subtitles
+<p>              - Paragraphs of text
+<span>           - Inline container used for styling or semantic purposes
+<form>           - Represents a form for user input
+<input>          - Input fields in the form
+<textarea>       - Multiline text input for the message field
+<button>         - Submission button for the form
+<noscript>       - Optional tag to define fallback content for users without JS
+
+CSS Properties Used:
+---------------------
+box-sizing           - Ensures padding and borders are included in width/height
+margin               - Sets outer spacing of elements
+padding              - Controls inner spacing of elements
+display              - Manages layout models like flex, block, etc.
+flex                 - Flexbox growth/shrink behavior
+flex-direction       - Specifies row or column layout in flexbox
+align-items          - Aligns items vertically in a flex container
+justify-content      - Aligns items horizontally in a flex container
+height               - Sets element height
+max-width            - Restricts width to avoid overflow
+width                - Sets the width of elements
+font-size            - Controls text size
+font-weight          - Adjusts thickness of text
+color                - Sets the text color
+background-color     - Defines background fill color
+text-decoration      - Removes or styles underlines/links
+transition           - Adds animation effects on hover
+border               - Adds outline and borders to elements
+border-radius        - Rounds the corners of boxes
+border-top / bottom  - Styles top and bottom borders
+overflow-x           - Controls horizontal scrolling
+z-index              - Manages stacking order of overlapping elements
+position             - Defines how an element is positioned (static, sticky, etc.)
+top / bottom / left  - Positions elements with respect to their containers
+gap                  - Adds spacing between flex/grid items
+list-style           - Removes or styles list bullet points
+box-shadow           - Adds subtle shadows to elements
+object-fit           - Controls how images are resized
+object-position      - Aligns content inside containers
+text-align           - Controls horizontal alignment of text
+
+JavaScript Use:
+---------------
+I used JavaScript to dynamically load the footer using `fetch('footer.html')` on each page, keeping the code DRY and easy to maintain.
+
+Bootstrap Use:
+--------------
+I used Bootstrap to apply a styled light button (`btn btn-light`) on the homepage’s call-to-action "Contact me" button for quick and responsive styling.
